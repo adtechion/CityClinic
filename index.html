@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CITY CLINIC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="clinic_logo.png" alt="logo" class="logo">
+        <span class="name">CITY CLINIC</span>
+    </div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#doctors">DOCTORS</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <span class="tagline">YOUR HEALTH, OUR PRIORITY</span>
+        <h1>Healthcare That<br> Cares For You.</h1>
+        <p>
+            Providing trusted medical care with compassion,
+            experience and dedication. Your well-being is
+            at the heart of everything we do.
+        </p>
+        <a href="#appointment" class="btn">Book An Appointment →</a>
+    </div>
+</section>
+
+
+<section id="about" class="about section">
+    <div class="section-heading">
+        <span>WHO WE ARE</span>
+        <h2>About Our Clinic</h2>
+        <p>Dedicated to making quality healthcare accessible to everyone.</p>
+    </div>
+
+    <div class="about-content">
+        <div class="about-image">
+            <img src="clinic.jpg" alt="Clinic interior">
+        </div>
+
+        <div class="about-text">
+            <h3>Care That Makes A Difference</h3>
+            <p>
+                CITY CLINIC is committed to providing reliable,
+                patient-focused healthcare in a comfortable
+                and welcoming environment.
+            </p>
+            <p>
+                We believe every patient deserves individual
+                attention, clear communication and quality
+                medical care.
+            </p>
+
+            <div class="features">
+                <div>✓ Patient-focused care</div>
+                <div>✓ Experienced professionals</div>
+                <div>✓ Comfortable environment</div>
+                <div>✓ Commitment to your health</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="doctors" class="doctors section">
+    <div class="section-heading">
+        <span>OUR MEDICAL TEAM</span>
+        <h2>Meet Our Doctors</h2>
+        <p>Professional care from people who put your health first.</p>
+    </div>
+
+    <div class="doctor-container">
+        <div class="doctor-card">
+            <img src="doctor1.jpg" alt="Doctor">
+            <div class="doctor-info">
+                <h3>Dr.AT Kammo</h3>
+                <p>YE BAS HAI</p>
+                <span>Dedicated to patient care</span>
+            </div>
+        </div>
+
+        <div class="doctor-card">
+            <img src="doctor2.jpg" alt="Doctor">
+            <div class="doctor-info">
+                <h3>Dr.JY Natta</h3>
+                <p>Medical Specialist</p>
+                <span>Committed to your well-being</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section id="appointment" class="appointment section">
+    <div class="appointment-content">
+        <div class="appointment-info">
+            <span>WE ARE HERE FOR YOU</span>
+            <h2>Take The First Step Towards Better Health.</h2>
+            <p>
+                Schedule your visit with our clinic.
+                Fill in your details and our team can
+                get in touch with you.
+            </p>
+        </div>
+
+        <form id="appointmentForm">
+            <h3>Book An Appointment</h3>
+
+            <label for="patientName">Full Name</label>
+            <input type="text" id="patientName"
+                placeholder="Enter your name" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone"
+                placeholder="Enter phone number"
+                pattern="[0-9]{10}" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <label for="age">Age</label>
+            <input type="number" id="age"
+                placeholder="Enter your age"
+                min="1" max="120" required>
+
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" required>
+
+            <label for="message">Additional Information</label>
+            <textarea id="message"
+                placeholder="Write your message"></textarea>
+
+            <button type="submit" class="btn">
+                Request Appointment →
+            </button>
+
+            <p id="formMessage"></p>
+        </form>
+    </div>
+</section>
+
+<section id="contact" class="contact section">
+    <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Our Clinic</h2>
+        <p>We are always happy to hear from you.</p>
+    </div>
+
+    <div class="contact-container">
+        <div class="contact-card">
+            <h3>Our Location</h3>
+            <p>B-171 lane bhwariya marg, kammo ke gahr ke pas,BIHAR</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Phone Number</h3>
+            <p>+91 0112553530</p>
+        </div>
+
+        <div class="contact-card">
+            <h3>Email Address</h3>
+            <p>cityclinic@example.com</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>@ CITY CLINIC @<p>
+</footer>
+  
+<script type="module" src="script.js"></script>    
+</body>
+</html>

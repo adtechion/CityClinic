@@ -1,0 +1,418 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #263746;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    min-height: 80px;
+    padding: 12px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    object-fit:cover;
+}
+
+.name {
+    font-size: 21px;
+    font-weight: 800;
+    color: #167c80;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #344b5c;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #159a9c;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(90deg,
+        rgba(9, 45, 57, 0.88),
+        rgba(9, 45, 57, 0.35)),
+        url("clinic-banner.jpg") center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.tagline,
+.section-heading span,
+.appointment-info span {
+    color: #24b9b2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 500px;
+    color: #e0eeee;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #159a9c;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #107779;
+    transform: translateY(-2px);
+}
+
+/* COMMON SECTIONS */
+
+.section {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: #173d4a;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #71818a;
+    font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-text h3 {
+    font-size: 27px;
+    margin-bottom: 18px;
+    color: #173d4a;
+}
+
+.about-text p {
+    color: #71818a;
+    margin-bottom: 15px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 25px;
+    color: #167c80;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* DOCTORS */
+
+.doctors {
+    background: #f4f9fa;
+}
+
+.doctor-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.doctor-card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-7px);
+}
+
+.doctor-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.doctor-info {
+    padding: 22px;
+    text-align: center;
+}
+
+.doctor-info h3 {
+    color: #173d4a;
+    font-size: 19px;
+}
+
+.doctor-info p {
+    color: #159a9c;
+    margin: 7px 0;
+    font-weight: 600;
+}
+
+.doctor-info span {
+    color: #82919a;
+    font-size: 13px;
+}
+
+/* APPOINTMENT */
+
+.appointment {
+    background: #eaf5f5;
+}
+
+.appointment-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.appointment-info h2 {
+    font-size: 38px;
+    line-height: 1.3;
+    margin: 20px 0;
+    color: #173d4a;
+}
+
+.appointment-info p {
+    color: #71818a;
+}
+
+form {
+    background: white;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+form h3 {
+    margin-bottom: 22px;
+    font-size: 23px;
+    color: #173d4a;
+}
+
+form label {
+    display: block;
+    margin: 13px 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce5e8;
+    border-radius: 5px;
+    outline: none;
+    font-family: inherit;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #159a9c;
+    box-shadow: 0 0 0 3px rgba(21,154,156,0.1);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#formMessage {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    padding: 30px 20px;
+    text-align: center;
+    background: #f4f9fa;
+    border-radius: 8px;
+}
+
+.contact-card h3 {
+    color: #167c80;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #71818a;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123743;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p:first-child {
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+footer p:last-child {
+    font-size: 13px;
+    color: #b8cbd0;
+    margin-top: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    header {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .about-content,
+    .appointment-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .features,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 22px;
+    }
+}
