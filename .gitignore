@@ -67,3 +67,25 @@ node_modules/
 
 # dataconnect generated files
 .dataconnect
+
+
+node_modules/
+.env
+.env.*
+!.env.example
+
+firebase-debug.log
+firebase-debug.*.log
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+# Firebase Functions dependencies
+firebase/node_modules/
+
+# Private service account keys
+serviceAccountKey.json
+*-service-account*.json
+
